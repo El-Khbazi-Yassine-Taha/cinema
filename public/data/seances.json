@@ -1,0 +1,22 @@
+[
+  { "id": "sea-001", "filmId": "film-001", "salleId": "salle-001", "date": "2026-12-30", "time": "20:00", "price": 115, "format": "VOSTFR", "bookedSeats": 58, "totalSeats": 80, "status": "scheduled" },
+  { "id": "sea-002", "filmId": "film-002", "salleId": "salle-010", "date": "2026-12-30", "time": "18:30", "price": 115, "format": "VOSTFR", "bookedSeats": 74, "totalSeats": 96, "status": "ongoing" },
+  { "id": "sea-003", "filmId": "film-003", "salleId": "salle-002", "date": "2026-12-30", "time": "21:30", "price": 130, "format": "VF", "bookedSeats": 40, "totalSeats": 48, "status": "scheduled" },
+  { "id": "sea-004", "filmId": "film-004", "salleId": "salle-005", "date": "2026-12-30", "time": "15:00", "price": 65, "format": "VF", "bookedSeats": 49, "totalSeats": 60, "status": "completed" },
+  { "id": "sea-005", "filmId": "film-005", "salleId": "salle-001", "date": "2026-12-31", "time": "19:00", "price": 105, "format": "VOSTFR", "bookedSeats": 66, "totalSeats": 80, "status": "scheduled" },
+  { "id": "sea-006", "filmId": "film-006", "salleId": "salle-004", "date": "2026-12-31", "time": "22:00", "price": 90, "format": "VOSTFR", "bookedSeats": 52, "totalSeats": 70, "status": "scheduled" },
+  { "id": "sea-007", "filmId": "film-007", "salleId": "salle-003", "date": "2026-12-29", "time": "20:30", "price": 125, "format": "VF", "bookedSeats": 29, "totalSeats": 32, "status": "completed" },
+  { "id": "sea-008", "filmId": "film-008", "salleId": "salle-006", "date": "2026-12-28", "time": "17:30", "price": 60, "format": "AR", "bookedSeats": 35, "totalSeats": 40, "status": "completed" },
+  { "id": "sea-009", "filmId": "film-009", "salleId": "salle-007", "date": "2026-12-27", "time": "23:00", "price": 90, "format": "VOSTFR", "bookedSeats": 44, "totalSeats": 70, "status": "completed" },
+  { "id": "sea-010", "filmId": "film-012", "salleId": "salle-005", "date": "2026-12-26", "time": "16:30", "price": 60, "format": "VF", "bookedSeats": 38, "totalSeats": 60, "status": "completed" },
+  { "id": "sea-011", "filmId": "film-001", "salleId": "salle-008", "date": "2026-12-22", "time": "21:00", "price": 145, "format": "VOSTFR", "bookedSeats": 22, "totalSeats": 24, "status": "completed" },
+  { "id": "sea-012", "filmId": "film-003", "salleId": "salle-011", "date": "2026-12-18", "time": "19:30", "price": 105, "format": "VF", "bookedSeats": 48, "totalSeats": 60, "status": "completed" },
+  { "id": "sea-013", "filmId": "film-002", "salleId": "salle-003", "date": "2026-12-14", "time": "20:00", "price": 135, "format": "VO", "bookedSeats": 28, "totalSeats": 32, "status": "completed" },
+  { "id": "sea-014", "filmId": "film-004", "salleId": "salle-006", "date": "2026-12-08", "time": "14:00", "price": 65, "format": "VF", "bookedSeats": 31, "totalSeats": 40, "status": "completed" },
+  { "id": "sea-015", "filmId": "film-005", "salleId": "salle-010", "date": "2026-11-25", "time": "20:30", "price": 110, "format": "VOSTFR", "bookedSeats": 82, "totalSeats": 96, "status": "completed" },
+  { "id": "sea-016", "filmId": "film-006", "salleId": "salle-002", "date": "2026-11-12", "time": "21:45", "price": 115, "format": "VOSTFR", "bookedSeats": 39, "totalSeats": 48, "status": "completed" },
+  { "id": "sea-017", "filmId": "film-007", "salleId": "salle-004", "date": "2026-10-19", "time": "18:00", "price": 85, "format": "VF", "bookedSeats": 55, "totalSeats": 70, "status": "completed" },
+  { "id": "sea-018", "filmId": "film-008", "salleId": "salle-005", "date": "2026-09-22", "time": "19:00", "price": 60, "format": "AR", "bookedSeats": 42, "totalSeats": 60, "status": "completed" },
+  { "id": "sea-019", "filmId": "film-010", "salleId": "salle-007", "date": "2027-01-05", "time": "15:30", "price": 85, "format": "VF", "bookedSeats": 14, "totalSeats": 70, "status": "scheduled" },
+  { "id": "sea-020", "filmId": "film-009", "salleId": "salle-009", "date": "2026-12-20", "time": "22:30", "price": 70, "format": "VOSTFR", "bookedSeats": 0, "totalSeats": 48, "status": "cancelled" }
+]
